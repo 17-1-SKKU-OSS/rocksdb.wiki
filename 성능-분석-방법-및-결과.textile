@@ -1,4 +1,4 @@
-1. RockDB에는 성능 분석을 위해 db_bench 라는 이름의 benchmark가 존재한다.
+RockDB에는 플래시 스토리지 상의 성능 분석을 위해 db_bench 라는 이름의 benchmark가 존재한다.
 
 # Test 1. Bulk Load of keys in Sequential Order
 연속된 순서로 키 100000000 를 load 한다.
@@ -25,7 +25,7 @@
 
 # Test3. Randread
 
-   Read 1B keys in database in random order /
+   Read 1B keys in database in random order
    The database was first created by sequentially writing all the 1B keys /
    Keys : 16 bytes each /
    Values: 800 bytes each /
